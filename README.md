@@ -1,3 +1,15 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Web-Extension&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Web-Extension banner" />
+# MuseAi-Web-Extension
+> Muse AI Sidebar — a dark, animated Manifest V3 side-panel extension for Chrome and Edge that keeps Muse one click away.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+
+---
+
 # Muse AI Sidebar
 
 A dark, animated Manifest V3 side-panel extension for Chrome and Microsoft Edge that gives you a focused route to Muse AI without leaving the page you are working on.
