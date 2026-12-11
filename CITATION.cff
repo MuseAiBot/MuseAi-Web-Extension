@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Web-Extension, please cite it as below."
+type: software
+title: MuseAi-Web-Extension
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Sidebar — a dark, animated Manifest V3 side-panel extension for Chrome and Edge that keeps Muse one click away."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-Web-Extension"
+url: "https://museaibot.github.io/MuseAi-Web-Extension/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
