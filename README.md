@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Web-Extension&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Web-Extension banner" />
+
 # MuseAi-Web-Extension
 ![Web Extension hero banner](assets/hero.svg)
 > Muse AI Sidebar — a dark, animated Manifest V3 side-panel extension for Chrome and Edge that keeps Muse one click away.
