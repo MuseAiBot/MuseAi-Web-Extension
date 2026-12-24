@@ -1,7 +1,7 @@
 <div align="center">
 
 # MuseAi-Web-Extension
-![Web Extension hero banner](assets/hero.svg)
+
 > Muse AI Sidebar — a dark, animated Manifest V3 side-panel extension for Chrome and Edge that keeps Muse one click away.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
